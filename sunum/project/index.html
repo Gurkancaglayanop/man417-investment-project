@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MAN 417 Portfolio Presentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="deck.css">
+  <style>
+    html, body { margin: 0; background: #11162A; }
+    #deck { width: 1920px; margin: 24px auto; }
+    #deck section {
+      position: relative;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      margin-bottom: 24px;
+      box-shadow: 0 12px 40px rgba(0,0,0,.35);
+    }
+  </style>
+</head>
+<body>
+  <main id="deck">Loading presentation...</main>
+  <script>
+    Promise.all([
+      fetch("deck.json").then(r => r.json()),
+      fetch("deck.json").then(r => r.text())
+    ]).then(([deck]) => {
+      return Promise.all(deck.order.map(async name => {
+        const response = await fetch(`slides/${name}.html`);
+        if (!response.ok) throw new Error(`Cannot load ${name}.html`);
+        return response.text();
+      }));
+    }).then(parts => {
+      document.getElementById("deck").innerHTML = parts.join("\n");
+    }).catch(error => {
+      document.getElementById("deck").text = error.message;
+    });
+  </script>
+</body>
+</html>
