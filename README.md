@@ -9,14 +9,14 @@ Ekip: Gürkan Çağlayan, Berra Burat, Halil Akdeniz, İnci Karakoç, Buse Orman
 | Klasör | Ne var |
 |---|---|
 | `sunum/` | Sunumun kendisi (HTML slaytlar). Canlı hali: https://claude.ai/artifact/UeRNk2fpezyLxhNzA5cQyD |
-| `konusma-metinleri/` | Sunumda okunacak metinler. Her slayta bir dosya, adı slaytla aynı. |
+| `konusma-metinleri/` | Sunumda okunacak metin. Şimdilik tek dosya (`tek-parca.md`), slayt sırasıyla. |
 | `rapor/` | Yazılı rapor (2.500–3.000 kelime, İngilizce, APA 7). |
-| `dokumantasyon/` | Ödev belgesi, ekip notu, veri dosyaları (`veri/`). |
+| `takım-arkadaslarına.md` | Ekip notu: onay durumu, iş listesi, AI için ilk mesaj. Önce bunu oku. |
+| `dokumantasyon/` | Ödev belgesi, veri dosyaları (`veri/`). |
 
 ## Slayt sırası
 
-Sıra `sunum/project/deck.json` içindeki `order` listesindedir. Konuşma metinleri aynı adı taşır:
-`sunum/project/slides/risk.html` ↔ `konusma-metinleri/risk.md`.
+Sıra `sunum/project/deck.json` içindeki `order` listesindedir. `konusma-metinleri/tek-parca.md` aynı sırayı izler, her slayta bir bölüm.
 
 ## Sunumu yerelde açmak
 
