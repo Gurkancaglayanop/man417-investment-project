@@ -73,7 +73,7 @@ Ekip lideri: Gürkan. **Bu dosya ile `odev-belgesi.docx` çelişirse bu dosya ge
 
 ## Klasörler
 
-- `sunum/project/`: Slides artifact (`deck.json`, `deck.css`, `slides/<id>.html`). Sıra `deck.json` → `order`. Yayın: https://claude.ai/artifact/UeRNk2fpezyLxhNzA5cQyD. Yayınlarken root `sunum/` (`deck.json` içindeki yol `project/deck.css`).
+- `sunum/project/`: Slides artifact (`deck.json`, `deck.css`, `slides/<id>.html`). Sıra `deck.json` → `order`. Yayın: GitHub Pages, https://gurkancaglayanop.github.io/man417-investment-project/ . `main`e push edilen her `sunum/project/` değişikliği `.github/workflows/pages.yml` ile ~1 dk içinde yayına girer; artifact'e yayınlama yok. `index.html` oynatıcıdır (← → gezinme, N notlar, F tam ekran, PDF); `<x-icon>`/`<x-shape>` öğelerini o çizer, yeni ikon adı eklenirse `ICONS` listesine de ekle.
 - `konusma-metinleri/tek-parca.md`: Türkçe konuşma metni, her slayta bir bölüm, `deck.json` sırasıyla. Slayttaki `<aside>` bunun kısa hali.
 - `rapor/`: Rapor (2.500–3.000 kelime, İngilizce, APA 7).
 - `takım-arkadaslarına.md` (ana klasörde): ekip notu, slayt onay durumu, iş listesi.

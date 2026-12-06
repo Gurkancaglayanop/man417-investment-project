@@ -9,35 +9,230 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="deck.css">
   <style>
-    html, body { margin: 0; background: #11162A; }
-    #deck { width: 1920px; margin: 24px auto; }
-    #deck section {
-      position: relative;
-      width: 1920px;
-      height: 1080px;
+    /* ---------- Viewer (everything here is outside the slides) ---------- */
+    html, body { margin: 0; height: 100%; background: #0B0F1E; overflow: hidden; }
+    #viewport { position: fixed; left: 0; top: 0; right: 0; bottom: 0; }
+    #stage {
+      position: absolute; left: 0; top: 0;
+      width: 1920px; height: 1080px;
+      transform-origin: 0 0;
+      box-shadow: 0 12px 60px rgba(0,0,0,.5);
+    }
+    #stage > section {
+      position: absolute; left: 0; top: 0;
+      width: 1920px; height: 1080px;
       overflow: hidden;
-      margin-bottom: 24px;
-      box-shadow: 0 12px 40px rgba(0,0,0,.35);
+      display: none;
+    }
+    #stage > section.active { display: block; }
+    #stage > section.active.cover { display: flex; }
+    section aside { display: none !important; }
+    #status { color: #B8BFD3; font: 18px Inter, Arial, sans-serif; padding: 40px; }
+
+    /* Click zones: left third = back, rest = forward */
+    #prev-zone, #next-zone { position: fixed; top: 0; bottom: 0; z-index: 5; }
+    #prev-zone { left: 0; width: 33%; cursor: w-resize; }
+    #next-zone { right: 0; width: 67%; cursor: e-resize; }
+
+    /* Toolbar */
+    #bar {
+      position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%);
+      z-index: 10; display: flex; align-items: center; gap: 4px;
+      background: rgba(17,22,42,.92); border: 1px solid #2C3350; border-radius: 12px;
+      padding: 6px; font: 14px Inter, Arial, sans-serif; color: #F4F2EC;
+      transition: opacity .3s;
+    }
+    body.idle #bar { opacity: 0; }
+    #bar button {
+      background: none; border: 0; color: inherit; font: inherit;
+      padding: 8px 12px; border-radius: 8px; cursor: pointer; white-space: nowrap;
+    }
+    #bar button:hover, #bar button[aria-pressed="true"] { background: #2C3350; }
+    #counter { min-width: 64px; text-align: center; font-variant-numeric: tabular-nums; color: #B8BFD3; }
+    #progress { position: fixed; left: 0; top: 0; height: 3px; background: #E8A33D; z-index: 10; transition: width .3s; }
+
+    /* Speaker notes panel */
+    #notes {
+      position: fixed; left: 0; right: 0; bottom: 0; height: 30vh;
+      z-index: 8; box-sizing: border-box; padding: 20px 28px 80px;
+      background: #F4F2EC; color: #2A3045; border-top: 4px solid #E8A33D;
+      font: 18px/1.5 Inter, Arial, sans-serif; overflow-y: auto; display: none;
+    }
+    body.show-notes #notes { display: block; }
+    #notes h4 { margin: 0 0 8px; font: 600 13px Inter, Arial, sans-serif; letter-spacing: 2px; text-transform: uppercase; color: #9A5A0A; }
+    #notes p { margin: 0; max-width: 1100px; }
+
+    @media (max-width: 640px) {
+      #bar .wide { display: none; }
+      #notes { height: 40vh; font-size: 16px; }
+    }
+
+    /* ---------- Stand-ins for the Claude Slides runtime elements ---------- */
+    x-shape, x-icon { display: block; }
+    x-shape[kind="arrow-right"] { clip-path: polygon(0 30%, 58% 30%, 58% 0, 100% 50%, 58% 100%, 58% 70%, 0 70%); }
+    x-shape[kind="arrow-down"]  { clip-path: polygon(30% 0, 70% 0, 70% 58%, 100% 58%, 50% 100%, 0 58%, 30% 58%); }
+    x-icon svg { width: 100%; height: 100%; display: block; }
+
+    /* ---------- Print / Save as PDF: one slide per page ---------- */
+    @media print {
+      @page { size: 1920px 1080px; margin: 0; }
+      html, body { overflow: visible; height: auto; background: none; }
+      #viewport { position: static; }
+      #stage { position: static; transform: none !important; box-shadow: none; }
+      #stage > section { position: relative; display: block !important; page-break-after: always; break-after: page; }
+      #stage > section.cover { display: flex !important; }
+      #bar, #notes, #progress, #prev-zone, #next-zone { display: none !important; }
+      *, *::before, *::after { animation: none !important; }
     }
   </style>
 </head>
 <body>
-  <main id="deck">Loading presentation...</main>
+  <div id="progress"></div>
+  <div id="viewport"><div id="stage"><p id="status">Loading presentation…</p></div></div>
+  <div id="prev-zone" aria-hidden="true"></div>
+  <div id="next-zone" aria-hidden="true"></div>
+  <div id="notes" aria-live="polite"><h4>Speaker notes</h4><p id="notes-text"></p></div>
+  <nav id="bar" aria-label="Presentation controls">
+    <button id="b-prev" title="Previous (←)">←</button>
+    <span id="counter">– / –</span>
+    <button id="b-next" title="Next (→)">→</button>
+    <button id="b-notes" class="wide" title="Speaker notes (N)" aria-pressed="false">Notes</button>
+    <button id="b-full" title="Full screen (F)">Full screen</button>
+    <button id="b-print" class="wide" title="Save as PDF">PDF</button>
+  </nav>
+
   <script>
-    Promise.all([
-      fetch("deck.json").then(r => r.json()),
-      fetch("deck.json").then(r => r.text())
-    ]).then(([deck]) => {
-      return Promise.all(deck.order.map(async name => {
-        const response = await fetch(`slides/${name}.html`);
-        if (!response.ok) throw new Error(`Cannot load ${name}.html`);
-        return response.text();
-      }));
-    }).then(parts => {
-      document.getElementById("deck").innerHTML = parts.join("\n");
-    }).catch(error => {
-      document.getElementById("deck").text = error.message;
+  (function () {
+    const ICONS = {
+      Tool: '<path d="m15 12-8.5 8.5a2.12 2.12 0 0 1-3-3L12 9"/><path d="M17.64 15 22 10.64"/><path d="m20.91 11.7-1.25-1.25c-.6-.6-.93-1.4-.93-2.25v-.86L16.01 4.6a5.56 5.56 0 0 0-3.94-1.64H9l.92.82A6.18 6.18 0 0 1 12 8.4v1.56l2 2h2.47l2.26 1.91"/>',
+      Settings: '<path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/>',
+      Lightning: '<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>',
+      Lightbulb: '<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/>',
+      Wrench: '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>'
+    };
+
+    const stage = document.getElementById('stage');
+    const viewport = document.getElementById('viewport');
+    const counter = document.getElementById('counter');
+    const progress = document.getElementById('progress');
+    const notesText = document.getElementById('notes-text');
+    let slides = [];
+    let current = 0;
+
+    function fit() {
+      const notesOpen = document.body.classList.contains('show-notes');
+      const w = window.innerWidth;
+      const h = window.innerHeight - (notesOpen ? document.getElementById('notes').offsetHeight : 0);
+      const s = Math.min(w / 1920, h / 1080);
+      stage.style.transform = `scale(${s})`;
+      stage.style.left = ((w - 1920 * s) / 2) + 'px';
+      stage.style.top = Math.max(0, (h - 1080 * s) / 2) + 'px';
+    }
+
+    function show(i, pushHash) {
+      if (!slides.length) return;
+      current = Math.max(0, Math.min(slides.length - 1, i));
+      slides.forEach((el, k) => el.classList.toggle('active', k === current));
+      counter.textContent = `${current + 1} / ${slides.length}`;
+      progress.style.width = ((current + 1) / slides.length * 100) + '%';
+      const aside = slides[current].querySelector('aside');
+      notesText.textContent = aside ? aside.textContent.trim() : '(No notes for this slide.)';
+      if (pushHash !== false) history.replaceState(null, '', '#' + (current + 1));
+    }
+
+    const next = () => show(current + 1);
+    const prev = () => show(current - 1);
+
+    function toggleNotes() {
+      const on = document.body.classList.toggle('show-notes');
+      document.getElementById('b-notes').setAttribute('aria-pressed', on);
+      fit();
+    }
+    function toggleFull() {
+      if (document.fullscreenElement) document.exitFullscreen();
+      else document.documentElement.requestFullscreen && document.documentElement.requestFullscreen();
+    }
+
+    function hydrate(root) {
+      root.querySelectorAll('x-icon').forEach(el => {
+        const body = ICONS[el.getAttribute('name')];
+        if (body) el.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
+      });
+    }
+
+    function slideFromHash() {
+      const n = parseInt(location.hash.slice(1), 10);
+      return Number.isFinite(n) ? n - 1 : 0;
+    }
+
+    fetch('deck.json')
+      .then(r => { if (!r.ok) throw new Error('Cannot load deck.json'); return r.json(); })
+      .then(deck => {
+        if (deck.title) document.title = deck.title;
+        return Promise.all(deck.order.map(async name => {
+          const res = await fetch(`slides/${name}.html`);
+          if (!res.ok) throw new Error(`Cannot load slides/${name}.html`);
+          return res.text();
+        }));
+      })
+      .then(parts => {
+        stage.innerHTML = parts.join('\n');
+        hydrate(stage);
+        slides = Array.from(stage.querySelectorAll(':scope > section'));
+        fit();
+        show(slideFromHash(), false);
+      })
+      .catch(err => {
+        document.getElementById('status').textContent =
+          err.message + (location.protocol === 'file:' ? ' — open this through a web server, not as a local file.' : '');
+      });
+
+    // Controls
+    document.getElementById('b-prev').onclick = prev;
+    document.getElementById('b-next').onclick = next;
+    document.getElementById('b-notes').onclick = toggleNotes;
+    document.getElementById('b-full').onclick = toggleFull;
+    document.getElementById('b-print').onclick = () => window.print();
+    document.getElementById('prev-zone').onclick = prev;
+    document.getElementById('next-zone').onclick = next;
+
+    document.addEventListener('keydown', e => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      switch (e.key) {
+        case 'ArrowRight': case 'ArrowDown': case 'PageDown': case ' ': case 'Enter': next(); break;
+        case 'ArrowLeft': case 'ArrowUp': case 'PageUp': case 'Backspace': prev(); break;
+        case 'Home': show(0); break;
+        case 'End': show(slides.length - 1); break;
+        case 'f': case 'F': toggleFull(); break;
+        case 'n': case 'N': toggleNotes(); break;
+        default: return;
+      }
+      e.preventDefault();
     });
+
+    // Swipe on phones
+    let touchX = null;
+    document.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; }, { passive: true });
+    document.addEventListener('touchend', e => {
+      if (touchX === null) return;
+      const dx = e.changedTouches[0].clientX - touchX;
+      if (Math.abs(dx) > 50) (dx < 0 ? next : prev)();
+      touchX = null;
+    });
+
+    // Hide toolbar when the mouse is still
+    let idleTimer;
+    function wake() {
+      document.body.classList.remove('idle');
+      clearTimeout(idleTimer);
+      idleTimer = setTimeout(() => document.body.classList.add('idle'), 2500);
+    }
+    document.addEventListener('mousemove', wake);
+    wake();
+
+    window.addEventListener('resize', fit);
+    window.addEventListener('hashchange', () => show(slideFromHash(), false));
+  })();
   </script>
 </body>
 </html>

@@ -53,7 +53,7 @@ Borsada da aynısı: bir yarışta kazananı tahmin etmek yerine, **yarışan he
 
 ## 5. Sunum iskeleti (17 slayt)
 
-Sunum linki: https://claude.ai/artifact/UeRNk2fpezyLxhNzA5cQyD
+Sunum linki (Claude hesabı gerekmez): https://gurkancaglayanop.github.io/man417-investment-project/
 ✅ onaylı, donduruldu (değiştirme) · 🟡 onay bekliyor · ❌ yapılacak
 
 | # | Slayt | Durum | Tek cümlede ne anlatıyor |
