@@ -86,7 +86,7 @@ Sunum linki (Claude hesabı gerekmez): https://gurkancaglayanop.github.io/man417
 | 4. kişi | 11–13 | `konusma-metinleri/kisi-4-en.md` · `kisi-4-tr.md` |
 | 5. kişi | 14–16 | `konusma-metinleri/kisi-5-en.md` · `kisi-5-tr.md` |
 
-1. ve 5. kişinin metni kendi yazdıkları. 2. kişinin metni Gürkan onaylı. 3–4. kişilerin İngilizce metni Türkçe metnin çevirisi; kendi metnini yazan olursa dosyasını onunla değiştirsin.
+1. ve 5. kişinin metni kendi yazdıkları. 2. kişinin metni Gürkan onaylı. 4. kişinin metni Gürkan onayına taslak. 3. kişinin metni hazır değil.
 
 ---
 
