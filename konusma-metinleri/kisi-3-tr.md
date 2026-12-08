@@ -1,15 +1,27 @@
 # 3. kişi · Sayfa 8–10 · Türkçe
 
-Kaynak: `tek-parca.md`, slayt 8–10.
+Kaynak: konuşmacının kendi metni (PDF, 7 Ara 2026); yanlış ve eskimiş yerler düzeltildi (8 Ara 2026). Rakamlar slayt 8–10'dan.
 
-## Sayfa 8 – ASML temel analiz
+## Sayfa 8 – Büyüyen, kârlı, neredeyse borçsuz
 
-Bu slayt tek bir soruyu cevaplıyor: 30 Eylül'de bildiğimiz finansal veriler ASML'yi almamızı destekliyor muydu? Sadece o güne kadar açıklanmış raporları kullandık: 2025 yıllık sonuçları (28 Ocak) ve 2026 ilk yarı sonuçları (15 Temmuz). Önce kendi geçmişi, sağdaki kartlar: ilk yarıda satışlar %17 arttı, 15,4 milyar eurodan 18,1 milyar euroya. Hisse başı kâr 11,90 eurodan 14,74 euroya çıktı, %24 artış. 15 Temmuz'da şirket 2026 satış beklentisini 36–40 milyar eurodan 43–45 milyar euroya yükseltti. 2025'te de 11 milyar euro serbest nakit akışı yarattı. Sonra rakipler, tablo: Applied Materials, Lam Research ve KLA, çip makinesi yapan diğer büyük şirketler. Faaliyet marjı, her 100 birim satıştan kalan faaliyet kârı. ROE, ortakların koyduğu paraya göre yıllık kâr. Borç/özsermaye, ortakların her 1 birim parasına karşı uzun vadeli borç. ASML her sütunda birinci değil: son çeyrekte Lam daha hızlı büyüdü, KLA daha kârlı; KLA'nın ROE'si yüksek ama borcu neredeyse özsermayesi kadar. ASML'nin farkı borçta: 0,09, rakiplerde 0,30 ile 0,93 arası. Buradan iki sonuç çıkıyor. Birincisi, bütün çip makinesi sektörü kazanıyor; bu kazma-kürek tezimizi destekliyor. İkincisi, ASML'yi seçme nedenimiz: EUV makinesini yapan tek şirket, hızlı büyüyor ve neredeyse borçsuz.
+Önce şunu soralım: 30 Eylül'de elimizdeki bilgi ASML almayı destekliyor muydu? Bence evet. 2026'nın ilk yarısında satışlar yüzde 17 artarak 15,4 milyar avrodan 18,1 milyar avroya çıktı. Hisse başına kâr yüzde 24 artıp 11,90'dan 14,74 avroya yükseldi. Temmuzda ASML yıllık satış beklentisini de 36–40 milyar avrodan 43–45 milyar avroya çekti.
 
-## Sayfa 9 – ASML değerleme
+Tablodaki Applied Materials, Lam Research ve KLA, ASML'nin doğrudan rakibi değil. Onlar çip fabrikasının başka adımları için makine yapıyor, ama aynı sektördeler ve aynı müşterilere satıyorlar. Onlarla kıyaslayınca ASML her kalemde birinci değil. Satış büyümesinde Lam ve Applied'ın, kâr marjında ve özkaynak kârlılığında KLA'nın gerisinde. Ama borçta açık ara önde: uzun vadeli borcu özkaynağının sadece 0,09'u, diğer üçünde bu oran 0,30 ile 0,93 arasında. Yani sektörün tamamı güçlü, ASML ise bunun içinde en az borçlusu. Bu da bizim tezimizi destekliyor.
 
-Ödev her büyük hisse için bir değerleme ve AL / TUT / SAT tavsiyesi istiyor. 30 Eylül'de bildiğimiz rakamlar: kapanış fiyatı 1.811,67 dolar. Temmuz'daki ikinci çeyrek raporundan ilk yarı hisse başı kâr 14,74 euro, 384,1 milyon hisse, kısa vadeli yatırımlar dahil net nakit 3,86 milyar euro. Önce geçmiş kâra bakıyoruz. Son 12 ayın hisse başı kârı 27,57 euro: 2025 yılı 24,73, artı 2026 ilk yarı 14,74, eksi 2025 ilk yarı 11,90. Fiyatı euroya çevirince 1.599 euro (1 euro = 1,133 dolar). Yani geçmiş kâra göre F/K 58 kat. Sonra 2026 için kendi varsayımımız: şirketin 43–45 milyar euroluk satış beklentisinin ortası 44 milyar, ilk yarıdaki %31 net marjla hisse başı kâr yaklaşık 35,8 euro. Bu da yaklaşık 45 kat F/K. Satışı ve marjı oynatınca aralık 41 ile 49 kat. Yani yaklaşık %45 kâr büyümesi için 45 kat ödüyoruz: büyümeye göre makul, ama pazarlık fiyatı değil. Rakip F/K kullanmadık; DCF de yapmadık, çünkü ilk yarı serbest nakit akışı -1,29 milyar euro. ASML'yi almamızın nedeni tez ve bir önceki slayttaki temel analizdi. Değerleme "ucuz, daha al" demiyor. Bu yüzden tavsiyemiz HOLD (TUT): elimizdekini tutuyoruz.
+## Sayfa 9 – Büyümesi fiyatlanmış, ucuz değil: HOLD
 
-## Sayfa 10 – Teknik analiz
+Peki bu iyi şirket doğru fiyatta mıydı? Burada veriyi, hesabı ve varsayımı birbirinden ayırıyoruz.
 
-Teknik analiz temel tezimizi destekliyor mu? Kısa vadede hayır. Beş parçanın beşi de 2 Aralık'ta 200 günlük ortalamasının altında, yani düşüş trendinde. En sert düşüş çiplerde: ASML %27,5, SOXX %26,5. ASML'nin RSI'ı 38: zayıf ama 30'un altında değil, yani "aşırı satılmış, dönüş yakın" sinyali yok. NLR uzun süredir düşüşte, 200 günlük ortalamanın %28 altında. GRID ve KOID ise 50 günlük ortalamaya yakın, en sakin parçalar. Yorum: teknik tablo kısa vadede tezle çelişiyor ve değerleme slaytındaki temkinli "HOLD" kararını destekliyor. 5 yıllık tezi çürütmüyor, ama yeni alım için acele etmemek gerektiğini söylüyor. RSI ve ortalamalar karar destek aracı, tek başına al-sat sinyali değil.
+Veri olarak elimizde açıklanmış kârlar var. Bunlardan son 12 ayın hisse başına kârını hesaplıyoruz: 27,57 avro. Hisse fiyatını, yani 1.599 avroyu, bu kâra bölünce geriye dönük F/K yaklaşık 58 çıkıyor. Bu bir hesap.
+
+Sonra ileriye bakıyoruz. Burada varsayım yapıyoruz: 2026 satışı 44 milyar avro olsun, ilk yarıdaki yüzde 31 net marj sürsün. O zaman hisse başına kâr yaklaşık 35,8 avro, ileriye dönük F/K yaklaşık 45. Satış ve marj varsayımlarını biraz oynatınca bu 41 ile 49 arasında değişiyor.
+
+Yorumumuz şu: yaklaşık yüzde 45 kâr büyümesi için 45 kat kâr ödüyoruz. Bu büyüme için makul, ama ucuz değil. Benzer şirketlerin F/K'sıyla kıyaslamadık. DCF de yapmadık, çünkü ilk yarıda serbest nakit akışı eksiydi. Bunu da açıkça söylüyoruz. O yüzden önerimiz HOLD: ne güçlü bir al, ne de sat.
+
+## Sayfa 10 – Grafikler şimdilik bizimle aynı fikirde değil
+
+Son olarak teknik analize bakıyoruz, ama 2 Aralık verisiyle. Temel analiz olumluydu, grafikler ise şimdilik değil. Beş parçanın beşi de 200 günlük ortalamasının altında. En çok düşenler çipler: ASML yüzde 27,5, SOXX yüzde 26,5.
+
+ASML'nin RSI'ı 38. Zayıf bir momentum, ama 30'un altında olmadığı için aşırı satım sinyali de yok; yani "dip oldu, al" diyemiyoruz. GRID ve KOID ise 50 günlük ortalamaya yakın ve en dirençli parçalar.
+
+Sonuç: grafik temkinli bir HOLD'u destekliyor, acele edip daha fazla almayın diyor. Beş yıllık tezi çürütmüyor. Zaten bunlar karar destek araçları, tek başına al-sat sinyali değil.
