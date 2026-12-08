@@ -78,13 +78,15 @@ Sunum linki (Claude hesabı gerekmez): https://gurkancaglayanop.github.io/man417
 
 **Kim hangi slaytı sunuyor** (konuşma metni: `konusma-metinleri/tek-parca.md`):
 
-| Konuşmacı | Slayt |
-|---|---|
-| 1. kişi | 2–4 |
-| 2. kişi | 5–7 |
-| 3. kişi | 8–10 |
-| 4. kişi | 11–13 |
-| 5. kişi | 14–16 |
+| Konuşmacı | Slayt | Metin |
+|---|---|---|
+| 1. kişi | 1–4 | `konusma-metinleri/kisi-1-en.md` · `kisi-1-tr.md` |
+| 2. kişi | 5–7 | `konusma-metinleri/kisi-2-en.md` · `kisi-2-tr.md` |
+| 3. kişi | 8–10 | `konusma-metinleri/kisi-3-en.md` · `kisi-3-tr.md` |
+| 4. kişi | 11–13 | `konusma-metinleri/kisi-4-en.md` · `kisi-4-tr.md` |
+| 5. kişi | 14–16 | `konusma-metinleri/kisi-5-en.md` · `kisi-5-tr.md` |
+
+2–5. kişilerin İngilizce metni Türkçe metnin çevirisi. Kendi metnini yazan olursa dosyasını onunla değiştirsin.
 
 ---
 

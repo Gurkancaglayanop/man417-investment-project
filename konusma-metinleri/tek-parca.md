@@ -2,11 +2,11 @@
 
 Sunumun tüm konuşma metni, slayt sırasıyla (`sunum/project/deck.json`).
 
-**Konuşmacı dağılımı** (sayfa = slayt numarası; slayt 1 kapak, slayt 17 kaynaklar):
+**Konuşmacı dağılımı** (sayfa = slayt numarası; slayt 17 kaynaklar, konuşma yok). Kişi kişi metinler: `kisi-N-tr.md` ve `kisi-N-en.md`. 1. kişinin metni kendi yazdığı İngilizce metindir; burada slayt 1–4 için yazan Türkçe metin ondan biraz farklıdır.
 
 | Konuşmacı | Sayfa | Slaytlar |
 |---|---|---|
-| 1. kişi | 2–4 | Fikir, strateji, risk profili |
+| 1. kişi | 1–4 | Kapak, fikir, strateji, risk profili |
 | 2. kişi | 5–7 | Makro, borsalar, portföy |
 | 3. kişi | 8–10 | ASML temel analiz, ASML değerleme, teknik analiz |
 | 4. kişi | 11–13 | Karar günlüğü, performans, kıyas |
