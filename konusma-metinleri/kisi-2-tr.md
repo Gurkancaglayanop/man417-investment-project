@@ -1,15 +1,37 @@
 # 2. kişi · Sayfa 5–7 · Türkçe
 
-Kaynak: `tek-parca.md`, slayt 5–7.
+Kaynak: ekip lideri onaylı taslak (8 Ara 2026), `kisi-2-en.md` ile aynı. Rakamlar slayt 5–7'den. ENAG rakamı: ENAG, 3 Eyl 2026.
 
 ## Sayfa 5 – Makro: Türkiye ve ABD
 
-Parayı nereye koyacağımıza karar vermeden önce Türkiye ve ABD'ye aynı beş göstergeyle baktık, 30 Eylül'de bilinen son rakamlarla. Büyüme benzer: Türkiye %2,3, ABD %2,2. İşsizlik Türkiye'de %8,1, ABD'de %4,1. Asıl fark turuncu kutularda. Türkiye'de fiyatlar yılda %31,5 artıyor, ABD'de %3,4. TL bir yılda dolara karşı %15 değer kaybetti, dolar ise güçlendi. Yani Türkiye'de para eriyor. Faiz %37 ve kâğıt üstünde enflasyonun üstünde, ama 5 yıllık bir planı TL üzerine kurmak aslında bir kur bahsi. ABD'de para erimiyor ama pahalı: Fed 16 Eylül'de faizi artırdı, 10 yıllık faiz %5,3. Faiz yüksekken büyüme hisselerinin değeri düşer, borçla kurulan santral ve şebeke projeleri pahalılaşır; portföyümüzün %40'ı enerji. Kararımız: TL varlık yok, dolarla alıyoruz ve ABD faizini ana makro riskimiz sayıyoruz.
+Varlık seçmeden önce Türkiye'ye ve ABD'ye aynı beş göstergeyle baktık. Sadece 30 Eylül'e kadar yayımlanan veriyi kullandık.
+
+Sorun büyüme ya da istihdam değil. Sorun enflasyon ve kur.
+
+Türkiye'de fiyatlar yılda %31,5 artıyor. TL bir yılda dolara karşı %15 değer kaybetti. Gerçek tablo muhtemelen daha da kötü. Bağımsız ekonomistler (ENAG) Ağustos için %31,5 değil, %49 ölçtü.
+
+Politika faizi %37, yani kâğıt üstünde TL mevduat enflasyonu geçiyor. Ama bizim vademiz beş yıl ve üstü. Beş yıl TL tutmak bir kur bahsidir ve biz bu bahse girmek istemiyoruz.
+
+ABD'de sorun tam tersi. Para değerini koruyor ama pahalı. Fed 16 Eylül'de faiz artırdı, 10 yıllık faiz %5,3. Yüksek faiz büyüme hisselerinin değerini düşürür. Borçla kurulan enerji projelerini de pahalılaştırır, portföyümüzün %40'ı da enerji.
+
+Kararımız: TL varlık yok. Dolarla yatırım yapıyoruz ve yüksek ABD faizini ana makro riskimiz sayıyoruz.
 
 ## Sayfa 6 – Borsalar
 
-Makro tablosundan sonra borsalar. Grafik alıştan önceki 12 ayı dolar bazında gösteriyor; risk slaytıyla aynı dönem. Burada sadece fiyat var, temettü yok; bu yüzden S&P risk slaytında +%16, burada +%14. Nasdaq 100 +%23, S&P 500 +%14, BIST 100 −%8. BIST bahara kadar iyi gitti, sonra Eylül krizinde çöktü. Neden S&P ve Nasdaq ile kıyaslıyoruz: beş parçanın beşi de ABD borsalarında dolarla işlem görüyor ve ABD piyasasıyla birlikte hareket ediyor. Sağdaki kartlar: BIST TL bazında bile sadece +%8,5; enflasyon %31,5 iken bu reel kayıp. BIST TL bazında 5 yılda 8,5 kat oldu, kulağa harika geliyor; ama dolar bazında sadece %54, gerisi TL'nin erimesi. Alt şerit: fon krizi, siyasi şoklar, ani kural değişiklikleri Türkiye'de istisna değil, normal. 5 yıllık bir büyüme planı bunun üstüne kurulmaz.
+Grafik son 12 ayı dolar bazında gösteriyor, sadece fiyat. Nasdaq 100 %23, S&P 500 %14 yükseldi. BIST 100 %8 düştü.
+
+TL bazında bile BIST sadece %8,5 yükseldi. Enflasyon %31,5 iken bu reel kayıp.
+
+Beş yılda BIST TL bazında 8,5 kat oldu. Dolar bazında artış sadece %54. Kazancın çoğu şirketlerin değer yaratmasından değil, TL'nin değer kaybetmesinden geliyor.
+
+S&P ve Nasdaq ile kıyaslıyoruz, çünkü beş varlığımızın beşi de ABD'de, dolarla işlem görüyor.
 
 ## Sayfa 7 – Portföy
 
-1 Ekim'de ne aldık ve neden? 1 milyon TL'yi beş parçaya eşit böldük, her birine 200 bin TL. Hepsi ABD borsalarında işlem görüyor; ASML bir Hollanda şirketi ama biz Nasdaq'taki hissesini dolarla aldık. Tablonun son sütunu her birinin gerekçesi. ASML: ileri çipleri basan EUV makinelerinin tek üreticisi, her ileri çip bu makineden geçiyor. SOXX: 30 büyük çip şirketi; hangi çip şirketinin kazanacağını seçmiyoruz, hepsini alıyoruz. NLR: nükleer enerji; veri merkezleri kesintisiz elektrik ister. GRID: kablo, trafo ve şebeke; üretilen elektriğin veri merkezine ulaşması lazım. KOID: robot parçaları; yapay zekâ robotlara geçiyor. Sağdaki kartlar: enerji toplamda %40, bilerek, çünkü en büyük darboğaz o. Kur: paranın tamamını 1 Ekim'de 49,12 kurundan dolara çevirdik. Bu yüzden getiriyi hem dolar hem TL bazında ölçüyoruz; performans slaytında ikisini de göreceğiz. Neden eşit ağırlık: hangi darboğazın daha önemli olacağını bilmiyoruz, tahmin etmiyoruz. Son kart: bir kere aldık ve dönem sonuna kadar tutuyoruz. Bu dönemde al-sat yok, sadece HOLD, çünkü bu 5+ yıllık bir plan. İlk gün kurduğumuz portföy, bitişteki portföyle aynı.
+1 Ekim'de 1 milyon TL'nin tamamını beş varlığa yatırdık, her birine 200 bin TL. Parayı 49,12 kurundan dolara çevirdik.
+
+ASML en ileri çip makinelerinin tek üreticisi. SOXX 30 büyük çip şirketini tutuyor. NLR nükleer enerji. GRID kablo, trafo ve elektrik şebekesi. KOID robotların içindeki parçalar.
+
+Enerji portföyün %40'ı. Bu bilinçli bir tercih: yapay zekânın önündeki en büyük darboğaz enerji.
+
+Eşit ağırlık kullandık, çünkü hangi darboğazın daha önemli olacağını bilemeyiz ve tahmin etmiyoruz. Bir kere aldık, sonuna kadar tuttuk. Al-sat yok. İlk günkü portföy, son günkü portföy.
