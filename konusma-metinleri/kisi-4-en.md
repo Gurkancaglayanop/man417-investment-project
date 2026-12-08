@@ -8,6 +8,7 @@ What did we do during the period? We did not buy or sell. But that was a decisio
 14 October: ASML's third-quarter results. Sales were up 55% on the year before. The share fell 3.9% that day, but the business got stronger. So we did not sell.
 22 October: ASML fell 6.9% in one day. Lam Research's CEO talked about supply worries, and the whole chip sector fell. There was no ASML news. This was market mood, not a change in our idea.
 5 November: SOXX fell 12.1% in one day. It was its worst day since March 2020. After the 3 November US elections, people started to doubt AI spending. But on 14 October, ASML had said that demand is bigger than its 2027–28 supply. Prices fell; demand did not.
+20 November: SOXX fell 10.6% in one day, on new doubts about AI spending. It was our lowest point, 15,055 dollars. All weights were still inside the 15–25% band, so we held.
 2 December: the weights moved. Chips fell to 17–18%. GRID and KOID rose to 22–23%. All of them were still inside our 15–25% band, so we did not rebalance.
 Our rule: we do not trade on a two-month price move alone. If a weight leaves the band, we rebalance.
 

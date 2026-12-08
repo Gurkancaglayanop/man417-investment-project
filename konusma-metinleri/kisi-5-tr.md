@@ -1,15 +1,41 @@
 # 5. kişi · Sayfa 14–16 · Türkçe
 
-Kaynak: `tek-parca.md`, slayt 14–16.
+Kaynak: konuşmacının kendi metni.
 
-## Sayfa 14 – Risk-getiri ve son makro
+## Sayfa 14 – Güçlü yapay zekâ talebi, pahalı para
 
-30 Eylül'de ne bekledik, ne oldu? Güçlü ABD ekonomisi yapay zekâ harcamasını sürdürür dedik: ABD üçüncü çeyrekte yıllıklandırılmış %4,3 büyüdü, ASML'nin satışları %55 arttı, ama çip fiyatları yine düştü. Yarı yarıya tuttu. %5'in üstündeki faiz büyüme hisselerini vurur dedik: 10 yıllık faiz %5,29'dan %4,93'e indi; Fed faizi %3,75–4,00'te tuttu, iki üye artırma yönünde oy verdi. En çok çipler düştü; büyük ölçüde tuttu. Şebeke ve robot parçaları çiplerden sakin olur dedik: tuttu, GRID -%9,5, KOID -%6,4. Türkiye'de para erir dedik: Ekim enflasyonu %29,8 (Ağustos'ta %31,5), Merkez Bankası 22 Ekim'de faizi %36'ya indirdi, üçüncü çeyrek büyüme %3,0. Tuttu. TL değer kaybetmeye devam eder dedik: dolar/TL 1 Ekim'den beri 49,12'den 50,86'ya çıktı, +%3,5. Tuttu. Türkiye'den uzak dur dedik: BIST düştü, ama biz daha çok düştük; ödülü olmadı. Risk tarafında beklediğimiz betayı (2,0) gördük, 1,9. Volatilite beklenenden yüksek çıktı: %33 yerine %50, çünkü dönem sert bir düşüş dönemiydi. Sonuç: planladığımız riski aldık ve bu 2 ayda aleyhimize döndü. 5 yıllık tez hâlâ bir hipotez.
+Şimdi beklentilerimizi gerçekleşen sonuçlarla karşılaştıralım.
 
-## Sayfa 15 – En iyi ve en kötü karar
+Yapay zekâ talebi güçlü kaldı ve ASML'nin satışları %55 arttı. Faiz aslında düştü, ama çip hisseleri yine en çok düşen parça oldu. Yani düşüşün tek nedeni faiz değildi.
 
-En iyi kararımız 1 Ekim'deki yapı: sadece çip almadık, yanına şebeke, enerji ve robot parçası koyduk. Sadece ASML ve SOXX alsaydık yaklaşık %27 kaybederdik; beşli karışım %17,5 kaybetti. GRID ve KOID zararı azalttı. En kötü kararımız da aynı gün: hiç savunma katmanı koymadık, paranın tamamı tek bir temaya, yapay zekâ büyümesine bağlı, hedge yok. İsimler farklı ama hikâye tek: yapay zekâ hisseleri düşünce hepsi birlikte düştü. Almadan önce ortalama korelasyon 0,73'tü, bunu baştan söylüyordu; dönem içinde 0,86'ya çıktı. Ders: beş varlık beş farklı risk demek değil; kaç tane olduğuna değil, onları neyin hareket ettirdiğine bakmak lazım. Enerjideki %40 da bilinçli bir yoğunlaşma, otomatik güvenlik değil.
+Beklediğimiz gibi GRID ve KOID, çip hisselerinden daha iyi performans gösterdi.
+
+Beklenen volatilitemiz %33'tü ancak gerçekleşen volatilite yaklaşık %50 oldu.
+
+Aldığımız yüksek riskin karşılığını kısa vadede henüz alamadık. Agresif bir strateji için bu normal. Bu portföyü iki ay için değil, beş yıl ve üstü için kurduk.
+
+## Sayfa 15 – En büyük bahsimiz en büyük hatamızdı
+
+En iyi kararımız sadece çiplere değil, yapay zekânın farklı alanlarına yatırım yapmaktı. GRID ve KOID kayıplarımızı azaltmaya yardımcı oldu.
+
+En büyük hatamız bütün paramızı aynı yapay zekâ temasına yatırmaktı.
+
+Ortalama korelasyonumuz 0,73'ten 0,86'ya yükseldi. Bu, varlıklarımızın birlikte hareket ettiğini ve çeşitlendirmemizin sınırlı olduğunu gösteriyor.
+
+Beş farklı yatırımın her zaman beş farklı risk anlamına gelmediğini öğrendik.
 
 ## Sayfa 16 – Son söz
 
-Sonuç: bugün 1 milyon TL olsa aynı portföyü birebir kurmazdık. Kazma-kürek tezini korurduk, çünkü ASML, çipler ve altyapı darboğazları yapay zekâya bağımsız olarak bağlı. Ama aynı anda paranın %40'ını enerjide tutmazdık ve başta reddettiğimiz bir risk kontrol ya da hedge pozisyonunu düşünürdük. Son kararı dönemin tam sonucuna göre vermeliyiz. Strateji 5 yılı aşan bir hipotez; 2 ayda kanıtlanmış bir başarı değil. Mevduata göre fırsat maliyetimiz yaklaşık 207 bin TL. Kapanış cümlesi: Yapay zekânın nerede çalışacağını bilmiyoruz, ama çipsiz, makinesiz, elektriksiz ve bedensiz çalışamayacağını biliyoruz.
+Son olarak, bugün aynı portföyü oluşturur muyduk?
+
+Aynı yatırım temasını korurduk ancak portföy ağırlıklarını değiştirirdik.
+
+Fikri ve beş darboğazın hepsini korurduk. Ama yapay zekâ hisseleriyle birlikte hareket etmeyen savunma amaçlı bir parça eklerdik.
+
+TL mevduatıyla karşılaştırıldığında fırsat maliyetimiz yaklaşık 207.000 TL oldu.
+
+Ancak iki ay, beş yıllık bir yatırım stratejisini değerlendirmek için yeterli değildir.
+
+Yapay zekânın uzun vadeli potansiyeline hâlâ inanıyoruz.
+
+Dinlediğiniz için teşekkür ederim.

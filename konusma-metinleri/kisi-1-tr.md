@@ -23,8 +23,10 @@ Toplamda bir hisse ve dört ETF'imiz var. Paranın %40'ını enerji ve elektrik 
 ## Sayfa 4 – Risk profili
 
 Agresif bir büyüme stratejisi seçtik ve yüksek riski kabul ettik.
-Yatırımdan önce portföyümüzün yıllık volatilitesi %33'tü; S&P 500'ün ise %13.
-Geçmiş getirimiz %36, en büyük düşüşümüz %20, betamız 2'ydi.
+Volatilite, bir fiyatın bir yılda ne kadar dalgalandığını gösterir. Bu beş parça birlikte yılda yaklaşık %33 dalgalanıyor. S&P 500 ise %13. Yani piyasanın yaklaşık 2,5 katı risk alıyoruz.
+Almadan önceki 12 ayda bu beş parça birlikte temettü dahil %36 getirdi. S&P 500 %16 getirdi.
+Zirveden en büyük düşüşümüz %20'ydi; S&P 500'ün %9.
+Betamız 2'ydi: piyasa %1 oynarsa biz yaklaşık %2 oynuyoruz.
 Ortalama korelasyon da 0,73'tü. Yani çeşitlendirmemiz sınırlıydı, çünkü beş varlığın hepsi aynı yatırım temasına bağlıydı.
 Bu riskleri kabul ettik, çünkü yatırım vademiz en az beş yıl.
 Şimdi makroekonomik ortama bakalım.

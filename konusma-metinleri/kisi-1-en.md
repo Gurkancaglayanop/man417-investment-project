@@ -23,8 +23,10 @@ In total, we have one stock and four ETFs. We invested 40% in energy and electri
 ## Page 4 – Risk Profile
 
 We chose an aggressive growth strategy and accepted a high level of risk.
-Before our investment, our portfolio's annual volatility was 33%, compared to 13% for the S&P 500.
-Our historical return was 36%, our maximum drawdown was 20%, and our beta was 2.
+Volatility shows how much a price swings in a year. Together, these five swing about 33% a year. The S&P 500 swings 13%. So we take about 2.5 times the market's risk.
+In the 12 months before we bought, these five together returned 36%, with dividends. The S&P 500 returned 16%.
+Our worst fall from a peak was 20%; the S&P 500's was 9%.
+Our beta was 2: when the market moves 1%, we move about 2%.
 Also, the average correlation was 0.73. This means our diversification was limited because all five assets were connected to the same investment theme.
 We accepted these risks because our investment horizon was at least five years.
 Now, let's look at the macroeconomic environment.

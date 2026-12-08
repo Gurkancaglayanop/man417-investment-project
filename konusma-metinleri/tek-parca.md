@@ -2,7 +2,7 @@
 
 Sunumun tüm konuşma metni, slayt sırasıyla (`sunum/project/deck.json`).
 
-**Konuşmacı dağılımı** (sayfa = slayt numarası; slayt 17 kaynaklar, konuşma yok). Kişi kişi metinler: `kisi-N-tr.md` ve `kisi-N-en.md`. 1. kişinin metni kendi yazdığı İngilizce metindir; burada slayt 1–4 için yazan Türkçe metin ondan biraz farklıdır.
+**Konuşmacı dağılımı** (sayfa = slayt numarası; slayt 17 kaynaklar, konuşma yok). Kişi kişi metinler: `kisi-N-tr.md` ve `kisi-N-en.md`. 1. ve 5. kişinin metni kendi yazdıklarıdır; burada slayt 1–4 ve 14–16 için yazan Türkçe metin onlardan farklıdır (daha uzun, daha çok rakam).
 
 | Konuşmacı | Sayfa | Slaytlar |
 |---|---|---|
@@ -76,7 +76,7 @@ Teknik analiz temel tezimizi destekliyor mu? Kısa vadede hayır. Beş parçanı
 
 Slayt dosyası: `sunum/project/slides/decision-log.html` · **4. kişi başlar (11–13)**
 
-Dönem boyunca ne yaptık? Alım-satım yapmadık, ama bu bir karar: her büyük düşüşte "satalım mı?" diye baktık ve kurallarımıza göre tuttuk. 14 Ekim: ASML üçüncü çeyrek sonuçları, satışlar yıllık %55 arttı; hisse o gün %3,9 düştü ama şirket güçlendi, satmadık. 22 Ekim: ASML bir günde %6,9 düştü. Lam Research'ün CEO'su arz endişesi dile getirince bütün çip sektörü düştü; ASML'ye özel bir haber yoktu. Piyasa havası, tez değişikliği değil. 5 Kasım: SOXX bir günde %12,1 düştü, Mart 2020'den beri en kötü günü. 3 Kasım ABD seçimlerinden sonra yapay zekâ harcamasına şüpheyle bakıldı. Oysa ASML 14 Ekim'de talebin 2027–28 arzını aştığını söylemişti. Fiyat düştü, talep düşmedi. 2 Aralık: ağırlıklar kaydı, çipler %17-18'e indi, GRID ve KOID %22-23'e çıktı. Hepsi %15-25 bandının içinde olduğu için yeniden dengeleme yapmadık. Kuralımız: sadece 2 aylık fiyat hareketiyle işlem yok; bir ağırlık bandın dışına çıkarsa dengeleriz.
+Dönem boyunca ne yaptık? Alım-satım yapmadık, ama bu bir karar: her büyük düşüşte "satalım mı?" diye baktık ve kurallarımıza göre tuttuk. 14 Ekim: ASML üçüncü çeyrek sonuçları, satışlar yıllık %55 arttı; hisse o gün %3,9 düştü ama şirket güçlendi, satmadık. 22 Ekim: ASML bir günde %6,9 düştü. Lam Research'ün CEO'su arz endişesi dile getirince bütün çip sektörü düştü; ASML'ye özel bir haber yoktu. Piyasa havası, tez değişikliği değil. 5 Kasım: SOXX bir günde %12,1 düştü, Mart 2020'den beri en kötü günü. 3 Kasım ABD seçimlerinden sonra yapay zekâ harcamasına şüpheyle bakıldı. Oysa ASML 14 Ekim'de talebin 2027–28 arzını aştığını söylemişti. Fiyat düştü, talep düşmedi. 20 Kasım: SOXX bir günde %10,6 düştü, yapay zekâ harcamasına yeni şüpheler. Portföyün en dip noktası, 15.055 dolar. Ağırlıkların hepsi hâlâ %15-25 bandının içindeydi, tuttuk. 2 Aralık: ağırlıklar kaydı, çipler %17-18'e indi, GRID ve KOID %22-23'e çıktı. Hepsi %15-25 bandının içinde olduğu için yeniden dengeleme yapmadık. Kuralımız: sadece 2 aylık fiyat hareketiyle işlem yok; bir ağırlık bandın dışına çıkarsa dengeleriz.
 
 ## Slayt 12 · We lost 17% in USD, 15% in TRY
 
@@ -94,7 +94,7 @@ Docx BIST 100 ve en az iki alternatif istiyor; hepsini TL bazında, aynı dönem
 
 Slayt dosyası: `sunum/project/slides/risk-return.html` · **5. kişi başlar (14–16)**
 
-30 Eylül'de ne bekledik, ne oldu? Güçlü ABD ekonomisi yapay zekâ harcamasını sürdürür dedik: ABD üçüncü çeyrekte yıllıklandırılmış %4,3 büyüdü, ASML'nin satışları %55 arttı, ama çip fiyatları yine düştü. Yarı yarıya tuttu. %5'in üstündeki faiz büyüme hisselerini vurur dedik: 10 yıllık faiz %5,29'dan %4,93'e indi; Fed faizi %3,75–4,00'te tuttu, iki üye artırma yönünde oy verdi. En çok çipler düştü; büyük ölçüde tuttu. Şebeke ve robot parçaları çiplerden sakin olur dedik: tuttu, GRID -%9,5, KOID -%6,4. Türkiye'de para erir dedik: Ekim enflasyonu %29,8 (Ağustos'ta %31,5), Merkez Bankası 22 Ekim'de faizi %36'ya indirdi, üçüncü çeyrek büyüme %3,0. Tuttu. TL değer kaybetmeye devam eder dedik: dolar/TL 1 Ekim'den beri 49,12'den 50,86'ya çıktı, +%3,5. Tuttu. Türkiye'den uzak dur dedik: BIST düştü, ama biz daha çok düştük; ödülü olmadı. Risk tarafında beklediğimiz betayı (2,0) gördük, 1,9. Volatilite beklenenden yüksek çıktı: %33 yerine %50, çünkü dönem sert bir düşüş dönemiydi. Sonuç: planladığımız riski aldık ve bu 2 ayda aleyhimize döndü. 5 yıllık tez hâlâ bir hipotez.
+30 Eylül'de ne bekledik, ne oldu? Güçlü ABD ekonomisi yapay zekâ harcamasını sürdürür dedik: ABD üçüncü çeyrekte yıllıklandırılmış %4,3 büyüdü, ASML'nin satışları %55 arttı, ama çip fiyatları yine düştü. Yarı yarıya tuttu. %5'in üstündeki faiz büyüme hisselerini vurur dedik: 10 yıllık faiz %5,29'dan %4,93'e indi; Fed faizi %3,75–4,00'te tuttu, iki üye artırma yönünde oy verdi. Faiz geriledi ama çipler yine en çok düşen parça oldu; yani düşüşün tek nedeni faiz değil. Kısmen tuttu. Şebeke ve robot parçaları çiplerden sakin olur dedik: tuttu, GRID -%9,5, KOID -%6,4. Türkiye'de para erir dedik: Ekim enflasyonu %29,8 (Ağustos'ta %31,5), Merkez Bankası 22 Ekim'de faizi %36'ya indirdi, üçüncü çeyrek büyüme %3,0. Tuttu. TL değer kaybetmeye devam eder dedik: dolar/TL 1 Ekim'den beri 49,12'den 50,86'ya çıktı, +%3,5. Tuttu. Türkiye'den uzak dur dedik: BIST düştü, ama biz daha çok düştük; ödülü olmadı. Risk tarafında beklediğimiz betayı (2,0) gördük, 1,9. Volatilite beklenenden yüksek çıktı: %33 yerine %50, çünkü dönem sert bir düşüş dönemiydi. Sonuç: planladığımız riski aldık ve bu 2 ayda aleyhimize döndü. 5 yıllık tez hâlâ bir hipotez.
 
 ## Slayt 15 · Our biggest bet was our biggest mistake
 
@@ -106,7 +106,7 @@ En iyi kararımız 1 Ekim'deki yapı: sadece çip almadık, yanına şebeke, ene
 
 Slayt dosyası: `sunum/project/slides/closing.html`
 
-Sonuç: bugün 1 milyon TL olsa aynı portföyü birebir kurmazdık. Kazma-kürek tezini korurduk, çünkü ASML, çipler ve altyapı darboğazları yapay zekâya bağımsız olarak bağlı. Ama aynı anda paranın %40'ını enerjide tutmazdık ve başta reddettiğimiz bir risk kontrol ya da hedge pozisyonunu düşünürdük. Son kararı dönemin tam sonucuna göre vermeliyiz. Strateji 5 yılı aşan bir hipotez; 2 ayda kanıtlanmış bir başarı değil. Mevduata göre fırsat maliyetimiz yaklaşık 207 bin TL. Kapanış cümlesi: Yapay zekânın nerede çalışacağını bilmiyoruz, ama çipsiz, makinesiz, elektriksiz ve bedensiz çalışamayacağını biliyoruz.
+Sonuç: bugün 1 milyon TL olsa aynı portföyü birebir kurmazdık. Kazma-kürek tezini ve beş darboğazı korurduk; çiplerin yanındaki şebeke ve robot parçaları zararı azalttı. Değiştireceğimiz şey: yapay zekâ hisseleriyle birlikte hareket etmeyen savunma amaçlı bir parça eklerdik. En kötü kararımız buydu. Ölçeceğimiz şey: kaç parça tuttuğumuz değil, birlikte ne kadar hareket ettikleri; dönemde korelasyon 0,86'ydı. Strateji 5 yılı aşan bir hipotez; 2 ayda kanıtlanmış bir başarı değil. Mevduata göre fırsat maliyetimiz yaklaşık 207 bin TL. Kapanış cümlesi: Yapay zekânın nerede çalışacağını bilmiyoruz, ama çipsiz, makinesiz, elektriksiz ve bedensiz çalışamayacağını biliyoruz.
 
 ## Slayt 17 · Sources
 
