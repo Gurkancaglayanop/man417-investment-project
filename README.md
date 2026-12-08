@@ -1,6 +1,6 @@
 # MAN 417 · Investment Management Final Project
 
-**Picks and shovels for AI.** ₺1M portföy: ASML, SOXX, NLR, GRID, KOID, her biri %20. Dönem: 1 Ekim – 4 Aralık 2026.
+**Picks and shovels for AI.** ₺1M portföy: ASML, SOXX, NLR, GRID, KOID, her biri %20. Dönem: 1 Ekim – 2 Aralık 2026.
 
 Ekip: Gürkan Çağlayan, Berra Burat, Halil Akdeniz, İnci Karakoç, Buse Ormanlıoğlu.
 

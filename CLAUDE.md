@@ -7,7 +7,7 @@ Ekip lideri: Gürkan. **Bu dosya ile `odev-belgesi.docx` çelişirse bu dosya ge
 ## Kesin kurallar
 
 1. **Karar alma.** Portföy, slayt kapsamı, hikâye ya da kural konusunda kullanıcının söylemediği bir kararı uygulama, öneri olarak bile dosyaya yazma. Önce sor.
-2. **Portföy hiç değişmedi.** 1 Ekim 2026: ASML, SOXX, NLR, GRID, KOID, her biri %20 (₺1.000.000). Dönem boyunca (1 Ekim – 4 Aralık 2026) al-sat, rebalance, ağırlık değişikliği, nakde geçme, hedge yok. Tek karar HOLD. Başlangıç = bitiş. Başka portföy, "eski portföy" ya da değişim hikâyesi hiçbir yerde geçmez.
+2. **Portföy hiç değişmedi.** 1 Ekim 2026: ASML, SOXX, NLR, GRID, KOID, her biri %20 (₺1.000.000). Dönem boyunca (1 Ekim – 2 Aralık 2026) al-sat, rebalance, ağırlık değişikliği, nakde geçme, hedge yok. Tek karar HOLD. Başlangıç = bitiş. Başka portföy, "eski portföy" ya da değişim hikâyesi hiçbir yerde geçmez.
 3. **Rakam uydurma.** Her rakamın kaynağı ve yayın tarihi olsun. Bulamazsan boş bırak, "doğrulanamadı" de.
 4. **Look-ahead yok.** Aşağıdaki tabloya bak. Belirleyici olan verinin **yayın tarihi**, ait olduğu dönem değil.
 5. **Veri kontrolü.** Her rakamı kullanmadan önce dört kontrol: doğru mu, kaynağı ve yayın tarihi ne, sunum/rapor/kaynak slaytıyla tutarlı mı, look-ahead'e uyuyor mu. Geçmeyen rakam kullanılmaz.
@@ -21,7 +21,7 @@ Ekip lideri: Gürkan. **Bu dosya ile `odev-belgesi.docx` çelişirse bu dosya ge
 - Ödev "önce körü körüne kur, sonra analiz et" **demiyor**. Analiz kararı destekler (docx bölüm 1, 6, 7, 8).
 - Bizde sıra şu: kazma-kürek tezi, ardından 30 Eylül'e kadar yayımlanmış veriyle analiz, sonra 1 Ekim alımı. Kuruluş analizleri alıştan önce bilinebilecek bilgiyle yapıldı.
 - Sunumda portföy slaytı analizlerden önce gelir. Bu anlatım sırasıdır, karar sırası değil.
-- ASML: temel analiz (slayt 8) "neden alınır" sorusunu cevaplar. Değerleme (slayt 9) net sinyal vermiyor, bu yüzden tavsiye **HOLD = elimizdekini tut**. BUY yazılmaz, çünkü değerleme bunu desteklemiyor. Bu bir çelişki değil.
+- ASML: temel analiz (slayt 8) "neden alınır" sorusunu cevaplar. Değerleme (slayt 9): F/K geçmiş kâra göre 58, 2026 tahminine göre ~45; büyümeye göre makul, ucuz değil. Bu yüzden tavsiye **HOLD = elimizdekini tut**. BUY yazılmaz, çünkü değerleme bunu desteklemiyor. Bu bir çelişki değil.
 - ETF'ler: alım gerekçesi tez ve ETF'e uygun analizler (aşağıdaki tablo). Değerleme yok.
 
 ## Docx bir menü, hepsini yapmıyoruz
@@ -50,7 +50,7 @@ Ekip lideri: Gürkan. **Bu dosya ile `odev-belgesi.docx` çelişirse bu dosya ge
 | Strateji, risk profili, makro, borsalar, portföy, ASML temel analiz ve değerleme | 30 Eylül 2026 |
 | Karar günlüğü | Her satır kendi tarihi |
 | Teknik analiz | Slaytta yazan tarih |
-| Performans, kıyas, risk-getiri, son makro, en iyi/kötü, son söz | Dönem sonu (4 Aralık 2026 kapanışı) |
+| Performans, kıyas, risk-getiri, son makro, en iyi/kötü, son söz | Dönem sonu (2 Aralık 2026 kapanışı) |
 
 **Örnek:** TR işsizliği. Temmuz verisi (%8,1) 31 Ağustos'ta yayımlandı → makro slaytında kullanılır. Ağustos verisi Ekim'de yayımlandı → Ağustos'a ait olsa da kullanılamaz.
 

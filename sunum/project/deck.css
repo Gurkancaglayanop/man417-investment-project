@@ -571,7 +571,7 @@ h2 {
 }
 .benchmark-row {
   display: grid;
-  grid-template-columns: 240px 940px 100px;
+  grid-template-columns: 240px 1fr 230px;
   align-items: center;
   gap: 18px;
   height: 60px;

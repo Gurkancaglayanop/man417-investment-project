@@ -66,7 +66,7 @@ Sunum linki (Claude hesabı gerekmez): https://gurkancaglayanop.github.io/man417
 | 6 | Borsalar | ✅ | Dolar bazında BIST düştü, ABD yükseldi. |
 | 7 | Portföy | ✅ | Ne aldık, nerede işlem görüyor, ne kadar, neden. Enerji %40, kur. Al-sat yok, sadece HOLD. |
 | 8 | Temel analiz: ASML | ✅ | 30 Eylül'de bilinen rakamlarla: büyüyor, kârlı, neredeyse borçsuz; rakipler de güçlü. |
-| 9 | Değerleme: ASML | ✅ | Ucuz mu, pahalı mı? Karar: TUT. |
+| 9 | Değerleme: ASML | ✅ | Geçmiş kâra göre F/K 58, 2026 tahminine göre ~45: büyümeye göre makul, ucuz değil. Karar: TUT. |
 | 10 | Teknik analiz | 🟡 | Grafikler şimdilik bize katılmıyor. |
 | 11 | Karar günlüğü | 🟡 | Düşüşlerde neden satmadık? (kurallarla) |
 | 12 | Performans | 🟡 | Dolarda −%17, TL'de −%15. Risk ölçüleri. |
@@ -76,6 +76,16 @@ Sunum linki (Claude hesabı gerekmez): https://gurkancaglayanop.github.io/man417
 | 16 | Son söz | 🟡 | Bugün 1 milyon olsa aynısını kurar mıydık? + kapanış cümlesi |
 | 17 | Kaynaklar | 🟡 | Her figür ve tablonun kaynağı, numarasıyla. |
 
+**Kim hangi slaytı sunuyor** (konuşma metni: `konusma-metinleri/tek-parca.md`):
+
+| Konuşmacı | Slayt |
+|---|---|
+| 1. kişi | 2–4 |
+| 2. kişi | 5–7 |
+| 3. kişi | 8–10 |
+| 4. kişi | 11–13 |
+| 5. kişi | 14–16 |
+
 ---
 
 ## 6. İş akışı (sırayla)
@@ -83,9 +93,9 @@ Sunum linki (Claude hesabı gerekmez): https://gurkancaglayanop.github.io/man417
 Sunumun 17 slaytı var. Rakamlar 2 Aralık'a kadar.
 
 1. Slayt 10–17'yi onayla (Gürkan). 1–9 onaylandı ve donduruldu.
-2. **4 Aralık kapanışından sonra:** fiyatları güncelle, 2 Aralık rakamı taşıyan slaytları (10–15) yenile.
+2. ~~4 Aralık kapanışından sonra fiyatları güncelle.~~ Gerek yok: dönem 2 Aralık kapanışında bitiyor.
 3. ASML'nin 3. çeyrek rakamlarını kaynağından kontrol et. (TR işsizlik düzeltildi: %7,8 Ağustos verisiydi ve Ekim'de açıklandı; yerine 31 Ağustos'ta açıklanan Temmuz verisi %8,1 kondu.)
-4. Slayt 14'e Türkiye'de ne oldu ekle (Ekim–Kasım enflasyon, faiz, dolar: beklenti vs gerçek).
+4. ~~Slayt 14'e Türkiye'de ne oldu ekle (Ekim–Kasım enflasyon, faiz, dolar: beklenti vs gerçek).~~ Yapıldı (sunum 6).
 5. Slaytları ekranda tek tek aç, taşan yazı var mı bak.
 6. Rapor (2.500–3.000 kelime, İngilizce, APA 7). Henüz başlanmadı.
 7. Son kontrol: slayttaki ve rapordaki her rakam aynı mı, her rakamın kaynağı var mı?

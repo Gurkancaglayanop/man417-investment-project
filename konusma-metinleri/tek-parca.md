@@ -1,6 +1,16 @@
 # Konuşma metni · tek parça
 
-Sunumun tüm konuşma metni, slayt sırasıyla (`sunum/project/deck.json`). Grup üyelerine göre bölme henüz yapılmadı.
+Sunumun tüm konuşma metni, slayt sırasıyla (`sunum/project/deck.json`).
+
+**Konuşmacı dağılımı** (sayfa = slayt numarası; slayt 1 kapak, slayt 17 kaynaklar):
+
+| Konuşmacı | Sayfa | Slaytlar |
+|---|---|---|
+| 1. kişi | 2–4 | Fikir, strateji, risk profili |
+| 2. kişi | 5–7 | Makro, borsalar, portföy |
+| 3. kişi | 8–10 | ASML temel analiz, ASML değerleme, teknik analiz |
+| 4. kişi | 11–13 | Karar günlüğü, performans, kıyas |
+| 5. kişi | 14–16 | Risk-getiri ve son makro, en iyi/en kötü karar, son söz |
 
 ## Slayt 1 · Picks and shovels for AI
 
@@ -10,7 +20,7 @@ Açılış. Altına hücumda altın aramadık, kazma sattık. Hangi yapay zekâ 
 
 ## Slayt 2 · Picks and shovels: get paid, whoever wins
 
-Slayt dosyası: `sunum/project/slides/idea.html`
+Slayt dosyası: `sunum/project/slides/idea.html` · **1. kişi başlar (2–4)**
 
 Kazma-kürek stratejisi nedir? 1849'da Kaliforniya'da altına hücum oldu. Binlerce kişi altın aradı, çok azı zengin oldu. Garanti para kazananlar, onlara kazma, kürek ve malzeme satanlardı: altını kim bulursa bulsun, herkes kazma almak zorundaydı. Bugün yapay zekâda aynı yarış var. Yüzlerce şirket yapay zekâ geliştiriyor ve hangisinin kazanacağını kimse bilmiyor. Ama hangisi kazanırsa kazansın, hepsi çip basan makineye, çipe, elektriğe ve robot parçalarına para ödemek zorunda. Biz kazananı tahmin etmiyoruz; herkesin satın almak zorunda olduğu şeyi alıyoruz. Bir sonraki slayt bunu hangi beş parçayla yaptığımızı gösteriyor.
 
@@ -28,7 +38,7 @@ Grafik: her parçanın yıllık dalgalanması, portföyün kendisi ve piyasa. Po
 
 ## Slayt 5 · Türkiye: money melts. US: money costs more.
 
-Slayt dosyası: `sunum/project/slides/macro.html`
+Slayt dosyası: `sunum/project/slides/macro.html` · **2. kişi başlar (5–7)**
 
 Parayı nereye koyacağımıza karar vermeden önce Türkiye ve ABD'ye aynı beş göstergeyle baktık, 30 Eylül'de bilinen son rakamlarla. Büyüme benzer: Türkiye %2,3, ABD %2,2. İşsizlik Türkiye'de %8,1, ABD'de %4,1. Asıl fark turuncu kutularda. Türkiye'de fiyatlar yılda %31,5 artıyor, ABD'de %3,4. TL bir yılda dolara karşı %15 değer kaybetti, dolar ise güçlendi. Yani Türkiye'de para eriyor. Faiz %37 ve kâğıt üstünde enflasyonun üstünde, ama 5 yıllık bir planı TL üzerine kurmak aslında bir kur bahsi. ABD'de para erimiyor ama pahalı: Fed 16 Eylül'de faizi artırdı, 10 yıllık faiz %5,3. Faiz yüksekken büyüme hisselerinin değeri düşer, borçla kurulan santral ve şebeke projeleri pahalılaşır; portföyümüzün %40'ı enerji. Kararımız: TL varlık yok, dolarla alıyoruz ve ABD faizini ana makro riskimiz sayıyoruz.
 
@@ -46,15 +56,15 @@ Slayt dosyası: `sunum/project/slides/portfolio.html`
 
 ## Slayt 8 · Growing, profitable, almost no debt
 
-Slayt dosyası: `sunum/project/slides/asml-fundamental.html`
+Slayt dosyası: `sunum/project/slides/asml-fundamental.html` · **3. kişi başlar (8–10)**
 
 Bu slayt tek bir soruyu cevaplıyor: 30 Eylül'de bildiğimiz finansal veriler ASML'yi almamızı destekliyor muydu? Sadece o güne kadar açıklanmış raporları kullandık: 2025 yıllık sonuçları (28 Ocak) ve 2026 ilk yarı sonuçları (15 Temmuz). Önce kendi geçmişi, sağdaki kartlar: ilk yarıda satışlar %17 arttı, 15,4 milyar eurodan 18,1 milyar euroya. Hisse başı kâr 11,90 eurodan 14,74 euroya çıktı, %24 artış. 15 Temmuz'da şirket 2026 satış beklentisini 36–40 milyar eurodan 43–45 milyar euroya yükseltti. 2025'te de 11 milyar euro serbest nakit akışı yarattı. Sonra rakipler, tablo: Applied Materials, Lam Research ve KLA, çip makinesi yapan diğer büyük şirketler. Faaliyet marjı, her 100 birim satıştan kalan faaliyet kârı. ROE, ortakların koyduğu paraya göre yıllık kâr. Borç/özsermaye, ortakların her 1 birim parasına karşı uzun vadeli borç. ASML her sütunda birinci değil: son çeyrekte Lam daha hızlı büyüdü, KLA daha kârlı; KLA'nın ROE'si yüksek ama borcu neredeyse özsermayesi kadar. ASML'nin farkı borçta: 0,09, rakiplerde 0,30 ile 0,93 arası. Buradan iki sonuç çıkıyor. Birincisi, bütün çip makinesi sektörü kazanıyor; bu kazma-kürek tezimizi destekliyor. İkincisi, ASML'yi seçme nedenimiz: EUV makinesini yapan tek şirket, hızlı büyüyor ve neredeyse borçsuz.
 
-## Slayt 9 · Valuation gives no clear signal: HOLD
+## Slayt 9 · Priced for its growth, not cheap: HOLD
 
 Slayt dosyası: `sunum/project/slides/asml-valuation.html`
 
-Ödev her büyük hisse için bir değerleme ve AL / TUT / SAT tavsiyesi istiyor. F/K ya da hedef fiyat uydurmuyoruz. 30 Eylül'de bildiğimiz rakamlar: doğrulanmış kapanış fiyatı 1.811,67 dolar. Temmuz'daki ikinci çeyrek raporundan ilk yarı hisse başı kâr 14,74 euro, 384,1 milyon hisse, kısa vadeli yatırımlar dahil net nakit 3,86 milyar euro. 30 Eylül tarihli doğrulanabilir bir ileri kâr beklentisi, ya da rakip ve tarihsel F/K verisi bulamadık. İlk yarı serbest nakit akışı -1,29 milyar euro; bunu bir yıllık DCF için kullanmak yanıltıcı olur. Yani değerleme net bir sinyal vermiyor. ASML'yi almamızın nedeni tez ve bir önceki slayttaki temel analizdi. Değerleme ne "ucuz, daha al" diyor ne "pahalı, sat". Bu yüzden tavsiyemiz HOLD (TUT): elimizdekini tutuyoruz.
+Ödev her büyük hisse için bir değerleme ve AL / TUT / SAT tavsiyesi istiyor. 30 Eylül'de bildiğimiz rakamlar: kapanış fiyatı 1.811,67 dolar. Temmuz'daki ikinci çeyrek raporundan ilk yarı hisse başı kâr 14,74 euro, 384,1 milyon hisse, kısa vadeli yatırımlar dahil net nakit 3,86 milyar euro. Önce geçmiş kâra bakıyoruz. Son 12 ayın hisse başı kârı 27,57 euro: 2025 yılı 24,73, artı 2026 ilk yarı 14,74, eksi 2025 ilk yarı 11,90. Fiyatı euroya çevirince 1.599 euro (1 euro = 1,133 dolar). Yani geçmiş kâra göre F/K 58 kat. Sonra 2026 için kendi varsayımımız: şirketin 43–45 milyar euroluk satış beklentisinin ortası 44 milyar, ilk yarıdaki %31 net marjla hisse başı kâr yaklaşık 35,8 euro. Bu da yaklaşık 45 kat F/K. Satışı ve marjı oynatınca aralık 41 ile 49 kat. Yani yaklaşık %45 kâr büyümesi için 45 kat ödüyoruz: büyümeye göre makul, ama pazarlık fiyatı değil. Rakip F/K kullanmadık; DCF de yapmadık, çünkü ilk yarı serbest nakit akışı -1,29 milyar euro. ASML'yi almamızın nedeni tez ve bir önceki slayttaki temel analizdi. Değerleme "ucuz, daha al" demiyor. Bu yüzden tavsiyemiz HOLD (TUT): elimizdekini tutuyoruz.
 
 ## Slayt 10 · The charts disagree with us, for now
 
@@ -64,39 +74,39 @@ Teknik analiz temel tezimizi destekliyor mu? Kısa vadede hayır. Beş parçanı
 
 ## Slayt 11 · We held through the fall, by rule
 
-Slayt dosyası: `sunum/project/slides/decision-log.html`
+Slayt dosyası: `sunum/project/slides/decision-log.html` · **4. kişi başlar (11–13)**
 
-Dönem boyunca ne yaptık? Alım-satım yapmadık, ama bu bir karar: her büyük düşüşte "satalım mı?" diye baktık ve kurallarımıza göre tuttuk. 14 Ekim: ASML üçüncü çeyrek sonuçları, satışlar yıllık %55 arttı; hisse o gün %3,9 düştü ama şirket güçlendi, satmadık. 22 Ekim: ASML bir günde %6,9 düştü, tüm çip sektörü düştü, şirkete özel bir haber yoktu; piyasa havası, tez değişikliği değil. 5 Kasım: SOXX bir günde %12,1 düştü; fiyat düştü ama çipe, elektriğe, robota olan talep değişmedi. 2 Aralık: ağırlıklar kaydı, çipler %17-18'e indi, GRID ve KOID %22-23'e çıktı. Hepsi %15-25 bandının içinde olduğu için yeniden dengeleme yapmadık. Kuralımız: sadece 2 aylık fiyat hareketiyle işlem yok; bir ağırlık bandın dışına çıkarsa dengeleriz.
+Dönem boyunca ne yaptık? Alım-satım yapmadık, ama bu bir karar: her büyük düşüşte "satalım mı?" diye baktık ve kurallarımıza göre tuttuk. 14 Ekim: ASML üçüncü çeyrek sonuçları, satışlar yıllık %55 arttı; hisse o gün %3,9 düştü ama şirket güçlendi, satmadık. 22 Ekim: ASML bir günde %6,9 düştü. Lam Research'ün CEO'su arz endişesi dile getirince bütün çip sektörü düştü; ASML'ye özel bir haber yoktu. Piyasa havası, tez değişikliği değil. 5 Kasım: SOXX bir günde %12,1 düştü, Mart 2020'den beri en kötü günü. 3 Kasım ABD seçimlerinden sonra yapay zekâ harcamasına şüpheyle bakıldı. Oysa ASML 14 Ekim'de talebin 2027–28 arzını aştığını söylemişti. Fiyat düştü, talep düşmedi. 2 Aralık: ağırlıklar kaydı, çipler %17-18'e indi, GRID ve KOID %22-23'e çıktı. Hepsi %15-25 bandının içinde olduğu için yeniden dengeleme yapmadık. Kuralımız: sadece 2 aylık fiyat hareketiyle işlem yok; bir ağırlık bandın dışına çıkarsa dengeleriz.
 
 ## Slayt 12 · We lost 17% in USD, 15% in TRY
 
 Slayt dosyası: `sunum/project/slides/performance.html`
 
-Dönemin sonucu, 2 Aralık itibarıyla. Dolar bazında portföy %17,45 düştü: 20.358,89 dolardan 16.806,69 dolara. Aynı dönemde dolar TL karşısında %3,54 değer kazandı, bu yüzden TL bazında kayıp daha az: 1 milyon TL 854.713 TL oldu, yani -%14,53. Kaybın kaynağı varlık fiyatları, kur değil; doların yükselmesi TL sonucunu biraz yumuşattı. Alt sıra risk: günlük verilerden yıllıklandırılmış volatilite %49,7, S&P'nin iki katı. Sharpe -2,09: risksiz faizin (ABD 3 aylık bono, %4,03) altında kaldık, üstelik yüksek riskle. Beta 1,90: piyasa %1 oynadığında biz yaklaşık %2 oynadık; başta beklediğimiz 2,0'a çok yakın. En büyük düşüş %28,4, en dip nokta 20 Kasım. Not: sadece 44 işlem günü, bu oranlar istatistiksel olarak zayıf. 4 Aralık kapanışından sonra güncellenecek.
+Dönemin sonucu, 2 Aralık itibarıyla. Dolar bazında portföy %17,45 düştü: 20.358,89 dolardan 16.806,69 dolara. Aynı dönemde dolar TL karşısında %3,54 değer kazandı, bu yüzden TL bazında kayıp daha az: 1 milyon TL 854.713 TL oldu, yani -%14,53. Kaybın kaynağı varlık fiyatları, kur değil; doların yükselmesi TL sonucunu biraz yumuşattı. Alt sıra risk: günlük verilerden yıllıklandırılmış volatilite %49,7, S&P'nin iki katı. Sharpe -2,09: risksiz faizin (ABD 3 aylık bono, %4,03) altında kaldık, üstelik yüksek riskle. Beta 1,90: piyasa %1 oynadığında biz yaklaşık %2 oynadık; başta beklediğimiz 2,0'a çok yakın. En büyük düşüş %28,4, en dip nokta 20 Kasım. Not: sadece 44 işlem günü, bu oranlar istatistiksel olarak zayıf.
 
-## Slayt 13 · In lira, only the safe options won
+## Slayt 13 · In lira, cash won and every risky asset lost
 
 Slayt dosyası: `sunum/project/slides/benchmarks.html`
 
-Docx BIST 100 ve en az iki alternatif istiyor; hepsini TL bazında, aynı dönemde (1 Ekim - 2 Aralık) karşılaştırıyoruz. Önceki versiyonda portföyün dolar getirisi BIST'in TL getirisiyle kıyaslanmıştı, bu yanlıştı; artık hepsi TL. Sonuç: TL mevduat (%37 politika faizi varsayımıyla, basit faiz, 62 gün, vergi öncesi) +%6,3. Dolar +%3,5. Euro yatay. BIST 100 -%9,3. Altın TL bazında -%9,3. Biz -%14,5. Yani 1 milyon TL bizde 854.700 TL oldu; BIST'te 906.800 TL, mevduatta yaklaşık 1.062.800 TL olurdu. BIST'in 5,2 puan, mevduatın yaklaşık 21 puan gerisindeyiz. Mevduat farkı fırsat maliyetimiz. Agresif bir portföy için kötü bir 2 ay; 5 yıllık hükmü değil.
+Docx BIST 100 ve en az iki alternatif istiyor; hepsini TL bazında, aynı dönemde (1 Ekim - 2 Aralık) karşılaştırıyoruz. Sonuç: TL mevduat (22 Ekim'e kadar %37, sonra %36 politika faizi, basit faiz, 62 gün, vergi öncesi) +%6,2. Dolar +%3,5. Euro yatay. BIST 100 -%9,3. Altın TL bazında -%9,3. Biz -%14,5. Yani 1 milyon TL bizde 854.700 TL oldu; BIST'te 906.800 TL, mevduatta yaklaşık 1.061.700 TL olurdu. BIST'in 5,2 puan, mevduatın 20,7 puan gerisindeyiz. Mevduatla aradaki yaklaşık 207 bin TL fırsat maliyetimiz. Agresif bir portföy için kötü bir 2 ay; 5 yıllık hükmü değil.
 
 ## Slayt 14 · Strong AI demand, expensive money
 
-Slayt dosyası: `sunum/project/slides/risk-return.html`
+Slayt dosyası: `sunum/project/slides/risk-return.html` · **5. kişi başlar (14–16)**
 
-30 Eylül'de ne bekledik, ne oldu? Güçlü ABD ekonomisi yapay zekâ harcamasını sürdürür dedik: talep sürdü, ASML'nin satışları %55 arttı, ama fiyatlar yine düştü. Yarı yarıya tuttu. %5'in üstündeki faiz büyüme hisselerini vurur dedik: tuttu, en çok çipler düştü. Şebeke ve robot parçaları çiplerden sakin olur dedik: tuttu, GRID -%9,5, KOID -%6,4. Türkiye'den uzak dur dedik: BIST düştü, ama biz daha çok düştük; doğru karar, ödülü yok. Risk tarafında beklediğimiz betayı (2,0) gördük, 1,9. Volatilite beklenenden yüksek çıktı: %33 yerine %50, çünkü dönem sert bir düşüş dönemiydi. Sonuç: planladığımız riski aldık ve bu 2 ayda aleyhimize döndü. 5 yıllık tez hâlâ bir hipotez.
+30 Eylül'de ne bekledik, ne oldu? Güçlü ABD ekonomisi yapay zekâ harcamasını sürdürür dedik: ABD üçüncü çeyrekte yıllıklandırılmış %4,3 büyüdü, ASML'nin satışları %55 arttı, ama çip fiyatları yine düştü. Yarı yarıya tuttu. %5'in üstündeki faiz büyüme hisselerini vurur dedik: 10 yıllık faiz %5,29'dan %4,93'e indi; Fed faizi %3,75–4,00'te tuttu, iki üye artırma yönünde oy verdi. En çok çipler düştü; büyük ölçüde tuttu. Şebeke ve robot parçaları çiplerden sakin olur dedik: tuttu, GRID -%9,5, KOID -%6,4. Türkiye'de para erir dedik: Ekim enflasyonu %29,8 (Ağustos'ta %31,5), Merkez Bankası 22 Ekim'de faizi %36'ya indirdi, üçüncü çeyrek büyüme %3,0. Tuttu. TL değer kaybetmeye devam eder dedik: dolar/TL 1 Ekim'den beri 49,12'den 50,86'ya çıktı, +%3,5. Tuttu. Türkiye'den uzak dur dedik: BIST düştü, ama biz daha çok düştük; ödülü olmadı. Risk tarafında beklediğimiz betayı (2,0) gördük, 1,9. Volatilite beklenenden yüksek çıktı: %33 yerine %50, çünkü dönem sert bir düşüş dönemiydi. Sonuç: planladığımız riski aldık ve bu 2 ayda aleyhimize döndü. 5 yıllık tez hâlâ bir hipotez.
 
 ## Slayt 15 · Our biggest bet was our biggest mistake
 
 Slayt dosyası: `sunum/project/slides/best-worst.html`
 
-En iyi kararımız 1 Ekim'deki yapı: sadece çip almadık, yanına şebeke, enerji ve robot parçası koyduk. Sadece ASML ve SOXX alsaydık yaklaşık %27 kaybederdik; beşli karışım %17,5 kaybetti. GRID ve KOID zararı azalttı. En kötü kararımız da aynı gün: hiç savunma katmanı koymadık, paranın tamamı tek bir temaya, yapay zekâ büyümesine bağlı, hedge yok. İsimler farklı ama hikâye tek: yapay zekâ hisseleri düşünce hepsi birlikte düştü. Ortalama korelasyon 0,73 bunu baştan söylüyordu. Ders: beş ETF beş farklı risk demek değil; kaç tane olduğuna değil, onları neyin hareket ettirdiğine bakmak lazım. Enerjideki %40 da bilinçli bir yoğunlaşma, otomatik güvenlik değil.
+En iyi kararımız 1 Ekim'deki yapı: sadece çip almadık, yanına şebeke, enerji ve robot parçası koyduk. Sadece ASML ve SOXX alsaydık yaklaşık %27 kaybederdik; beşli karışım %17,5 kaybetti. GRID ve KOID zararı azalttı. En kötü kararımız da aynı gün: hiç savunma katmanı koymadık, paranın tamamı tek bir temaya, yapay zekâ büyümesine bağlı, hedge yok. İsimler farklı ama hikâye tek: yapay zekâ hisseleri düşünce hepsi birlikte düştü. Almadan önce ortalama korelasyon 0,73'tü, bunu baştan söylüyordu; dönem içinde 0,86'ya çıktı. Ders: beş varlık beş farklı risk demek değil; kaç tane olduğuna değil, onları neyin hareket ettirdiğine bakmak lazım. Enerjideki %40 da bilinçli bir yoğunlaşma, otomatik güvenlik değil.
 
 ## Slayt 16 · Today, would we build the same 5+ year portfolio?
 
 Slayt dosyası: `sunum/project/slides/closing.html`
 
-Sonuç: bugün 1 milyon TL olsa aynı portföyü birebir kurmazdık. Kazma-kürek tezini korurduk, çünkü ASML, çipler ve altyapı darboğazları yapay zekâya bağımsız olarak bağlı. Ama aynı anda paranın %40'ını enerjide tutmazdık ve başta reddettiğimiz bir risk kontrol ya da hedge pozisyonunu düşünürdük. Son kararı dönemin tam sonucuna göre vermeliyiz. Strateji 5 yılı aşan bir hipotez; 2 ayda kanıtlanmış bir başarı değil. Kapanış cümlesi: Yapay zekânın nerede çalışacağını bilmiyoruz, ama çipsiz, makinesiz, elektriksiz ve bedensiz çalışamayacağını biliyoruz.
+Sonuç: bugün 1 milyon TL olsa aynı portföyü birebir kurmazdık. Kazma-kürek tezini korurduk, çünkü ASML, çipler ve altyapı darboğazları yapay zekâya bağımsız olarak bağlı. Ama aynı anda paranın %40'ını enerjide tutmazdık ve başta reddettiğimiz bir risk kontrol ya da hedge pozisyonunu düşünürdük. Son kararı dönemin tam sonucuna göre vermeliyiz. Strateji 5 yılı aşan bir hipotez; 2 ayda kanıtlanmış bir başarı değil. Mevduata göre fırsat maliyetimiz yaklaşık 207 bin TL. Kapanış cümlesi: Yapay zekânın nerede çalışacağını bilmiyoruz, ama çipsiz, makinesiz, elektriksiz ve bedensiz çalışamayacağını biliyoruz.
 
 ## Slayt 17 · Sources
 
